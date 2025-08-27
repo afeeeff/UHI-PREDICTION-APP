@@ -1,0 +1,10 @@
+# Python backend
+uhi-backend/venv/
+uhi-backend/__pycache__/
+uhi-backend/*.pyc
+uhi-backend/.env
+
+# React frontend
+uhi-frontend/node_modules/
+uhi-frontend/build/
+uhi-frontend/.env
